@@ -407,7 +407,6 @@ https://media.parvizshahbazi.com/ganjehozour/Main_tv/playlist.m3u8
 http://iran620.com:1935/live/IranJewishTv/playlist.m3u8
 #EXTINF:-1 tvg-id="WiseHumanTv.ir" tvg-name="Wise Human TV" tvg-logo="https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/WiseHumanTv.ir.png" group-title="مذهبی · سایر ادیان و معنوی" tvg-language="far" tvg-quality="FHD",انسان عاقل
 https://avr.host247.net/live/WiseHumanTv/playlist.m3u8
-
 #EXTINF:-1 tvg-name="GEM TV" group-title="GEM",GEM TV
 https://d2e40kvaojifd6.cloudfront.net/stream/gem_tv/playlist.m3u8
 #EXTINF:-1 tvg-name="GEM Film" group-title="GEM",GEM Film
